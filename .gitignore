@@ -1,0 +1,6 @@
+/dist/
+/.local/
+/*.html
+/*.notes.md
+node_modules/
+.DS_Store
